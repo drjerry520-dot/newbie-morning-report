@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-04T18:37+08:00",
+ "generated_at": "2026-12-04T18:48+08:00",
  "errors": [
-  "foreign_oi: requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='www.taifex.com.tw', port=443): Read timed out. (read timeout=30)"
+  "night_session: requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='www.taifex.com.tw', port=443): Read timed out. (read timeout=30)"
  ],
  "taiex": {
   "date": "2026-12-04",
@@ -374,9 +374,9 @@
   }
  ],
  "vix": {
-  "v": 20.57,
-  "chg": 2.11,
-  "pct": 11.43,
+  "v": 20.44,
+  "chg": 1.98,
+  "pct": 10.73,
   "date": "2026-12-04"
  },
  "vxn": {
@@ -404,33 +404,33 @@
   "date": "2026-12-03"
  },
  "dxy": {
-  "v": 105.218,
-  "chg": 0.178,
-  "pct": 0.17,
+  "v": 105.258,
+  "chg": 0.218,
+  "pct": 0.21,
   "date": "2026-12-04"
  },
  "brent": {
-  "v": 90.91,
-  "chg": -2.03,
-  "pct": -2.18,
+  "v": 90.73,
+  "chg": -2.21,
+  "pct": -2.38,
   "date": "2026-12-04"
  },
  "wti": {
-  "v": 82.73,
-  "chg": -1.63,
-  "pct": -1.93,
+  "v": 82.61,
+  "chg": -1.75,
+  "pct": -2.07,
   "date": "2026-12-04"
  },
  "gold": {
-  "v": 3667.0,
-  "chg": -103.8999,
-  "pct": -2.76,
+  "v": 3664.5,
+  "chg": -106.3999,
+  "pct": -2.82,
   "date": "2026-12-04"
  },
  "btc": {
-  "v": 51352.8516,
-  "chg": -1408.0391,
-  "pct": -2.67,
+  "v": 51293.2109,
+  "chg": -1467.6797,
+  "pct": -2.78,
   "date": "2026-12-04"
  },
  "us_date": "2026-12-03",
@@ -444,12 +444,12 @@
    ],
    [
     "美元指數",
-    "105.2（+0.17%）",
+    "105.3（+0.21%）",
     -1
    ],
    [
     "VIX 恐慌指數",
-    "20.6（+11.4%）",
+    "20.4（+10.7%）",
     -1
    ]
   ]
@@ -581,12 +581,10 @@
    "last_on": "2026-11-27"
   }
  },
- "foreign": null,
- "night": {
-  "price": 42261.0,
-  "chg": 239.0,
-  "pct": 0.57,
-  "contract": "202612",
+ "foreign": {
+  "net": -103586,
+  "chg": 3102,
   "date": "2026-12-04"
- }
+ },
+ "night": null
 }
