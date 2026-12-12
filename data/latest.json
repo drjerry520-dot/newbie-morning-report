@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T19:28+08:00",
+ "generated_at": "2026-12-12T19:48+08:00",
  "errors": [
   "foreign_oi: IndexError: list index out of range"
  ],
@@ -428,9 +428,9 @@
   "date": "2026-12-11"
  },
  "btc": {
-  "v": 47729.8516,
-  "chg": 799.4062,
-  "pct": 1.7,
+  "v": 47686.9688,
+  "chg": 756.5234,
+  "pct": 1.61,
   "date": "2026-12-12"
  },
  "us_date": "2026-12-11",
