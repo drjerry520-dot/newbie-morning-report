@@ -1,14 +1,13 @@
 {
- "generated_at": "2026-12-23T09:15+08:00",
+ "generated_at": "2026-12-23T09:42+08:00",
  "errors": [
-  "twse_taiex: requests.exceptions.ConnectionError: HTTPSConnectionPool(host='www.twse.com.tw', port=443): Max retries exceeded with url: /rwd/zh/afterTrading/FMTQIK?date=20261101&response=json (Caused by NameResolutionError(\"HTTPSConnection(host='www.twse.com.tw', port=443): Failed to resolve 'www.twse.com.tw' ([Errno -5] No address associated with hostname)\"))",
   "foreign_oi: IndexError: list index out of range"
  ],
  "taiex": {
-  "date": "2026-12-21",
-  "close": 39520.69,
-  "chg": 1083.31,
-  "pct": 2.82,
+  "date": "2026-12-22",
+  "close": 38667.49,
+  "chg": -853.2,
+  "pct": -2.16,
   "high250": 49822.55,
   "high60": 49822.55,
   "low60": 36033.29,
@@ -16,10 +15,6 @@
   "new_low60": false,
   "vol250": 33.6,
   "hist": [
-   [
-    "12-04",
-    40963.46
-   ],
    [
     "12-07",
     38886.28
@@ -63,6 +58,10 @@
    [
     "12-21",
     39520.69
+   ],
+   [
+    "12-22",
+    38667.49
    ]
   ]
  },
@@ -405,33 +404,33 @@
   "date": "2026-12-22"
  },
  "dxy": {
-  "v": 106.145,
-  "chg": -0.015,
+  "v": 106.153,
+  "chg": -0.007,
   "pct": -0.01,
   "date": "2026-12-22"
  },
  "brent": {
-  "v": 91.26,
-  "chg": 0.65,
-  "pct": 0.72,
+  "v": 91.07,
+  "chg": 0.46,
+  "pct": 0.51,
   "date": "2026-12-22"
  },
  "wti": {
-  "v": 84.28,
-  "chg": 2.34,
-  "pct": 2.86,
+  "v": 84.2,
+  "chg": 2.26,
+  "pct": 2.76,
   "date": "2026-12-22"
  },
  "gold": {
-  "v": 3617.7,
-  "chg": -18.2,
-  "pct": -0.5,
+  "v": 3612.3999,
+  "chg": -23.5,
+  "pct": -0.65,
   "date": "2026-12-22"
  },
  "btc": {
-  "v": 47335.1602,
-  "chg": 2350.8398,
-  "pct": 5.23,
+  "v": 47114.5508,
+  "chg": 2130.2305,
+  "pct": 4.74,
   "date": "2026-12-23"
  },
  "us_date": "2026-12-22",
@@ -445,7 +444,7 @@
    ],
    [
     "美元指數",
-    "106.1（-0.01%）",
+    "106.2（-0.01%）",
     0
    ],
    [
@@ -456,17 +455,13 @@
   ]
  },
  "breadth": {
-  "date": "2026-12-21",
-  "shortBear": 53.4,
-  "shortBull": 21.14,
-  "longBear": 68.49,
+  "date": "2026-12-22",
+  "shortBear": 32.08,
+  "shortBull": 28.58,
+  "longBear": 66.98,
   "longBull": 6.6,
   "n": 1088,
   "hist": [
-   [
-    "11-24",
-    89.06
-   ],
    [
     "11-25",
     90.17
@@ -485,15 +480,15 @@
    ],
    [
     "12-01",
-    44.12
+    44.03
    ],
    [
     "12-02",
-    19.49
+    19.58
    ],
    [
     "12-03",
-    12.68
+    12.78
    ],
    [
     "12-04",
@@ -501,15 +496,15 @@
    ],
    [
     "12-07",
-    27.11
+    27.21
    ],
    [
     "12-08",
-    28.58
+    28.49
    ],
    [
     "12-09",
-    38.88
+    39.06
    ],
    [
     "12-10",
@@ -537,23 +532,27 @@
    ],
    [
     "12-18",
-    60.35
+    60.26
    ],
    [
     "12-21",
-    53.4
+    53.31
+   ],
+   [
+    "12-22",
+    32.08
    ]
   ]
  },
  "signals": {
   "watch": {
-   "on": true,
-   "since": "2026-12-15",
+   "on": false,
+   "since": null,
    "last_on": "2026-12-21"
   },
   "AB_warn": {
-   "on": true,
-   "since": "2026-12-15",
+   "on": false,
+   "since": null,
    "last_on": "2026-12-21"
   },
   "HC2": {
@@ -562,8 +561,8 @@
    "last_on": "2026-11-23"
   },
   "C": {
-   "on": true,
-   "since": "2026-12-15",
+   "on": false,
+   "since": null,
    "last_on": "2026-12-21"
   },
   "C_plus": {
