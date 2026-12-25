@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T09:43+08:00",
+ "generated_at": "2026-12-25T10:26+08:00",
  "errors": [
   "foreign_oi: IndexError: list index out of range",
   "night_session: KeyError: '交易時段'"
@@ -429,9 +429,9 @@
   "date": "2026-12-24"
  },
  "btc": {
-  "v": 49409.9297,
-  "chg": 2411.1445,
-  "pct": 5.13,
+  "v": 49473.6094,
+  "chg": 2474.8242,
+  "pct": 5.27,
   "date": "2026-12-25"
  },
  "us_date": "2026-12-24",
