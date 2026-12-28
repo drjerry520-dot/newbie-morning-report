@@ -1,6 +1,7 @@
 {
- "generated_at": "2026-12-28T09:38+08:00",
+ "generated_at": "2026-12-28T10:01+08:00",
  "errors": [
+  "twse_taiex: requests.exceptions.ConnectionError: HTTPSConnectionPool(host='www.twse.com.tw', port=443): Max retries exceeded with url: /rwd/zh/afterTrading/FMTQIK?date=20261101&response=json (Caused by NameResolutionError(\"HTTPSConnection(host='www.twse.com.tw', port=443): Failed to resolve 'www.twse.com.tw' ([Errno -5] No address associated with hostname)\"))",
   "foreign_oi: IndexError: list index out of range"
  ],
  "taiex": {
@@ -404,38 +405,38 @@
   "date": "2026-12-24"
  },
  "dxy": {
-  "v": 106.122,
-  "chg": 0.062,
-  "pct": 0.06,
+  "v": 106.277,
+  "chg": 0.217,
+  "pct": 0.2,
   "date": "2026-12-27"
  },
  "brent": {
-  "v": 87.39,
-  "chg": -3.41,
-  "pct": -3.76,
+  "v": 87.94,
+  "chg": -2.86,
+  "pct": -3.15,
   "date": "2026-12-27"
  },
  "wti": {
-  "v": 80.14,
-  "chg": -0.79,
-  "pct": -0.98,
+  "v": 80.8,
+  "chg": -0.13,
+  "pct": -0.16,
   "date": "2026-12-27"
  },
  "gold": {
-  "v": 3639.2,
-  "chg": -7.5,
-  "pct": -0.21,
+  "v": 3621.1001,
+  "chg": -25.5999,
+  "pct": -0.7,
   "date": "2026-12-27"
  },
  "btc": {
-  "v": 48958.5391,
-  "chg": -339.1055,
-  "pct": -0.69,
+  "v": 48784.3789,
+  "chg": -513.2656,
+  "pct": -1.04,
   "date": "2026-12-28"
  },
  "us_date": "2026-12-24",
  "risk": {
-  "total": 1,
+  "total": 0,
   "items": [
    [
     "10 年期美債殖利率",
@@ -444,8 +445,8 @@
    ],
    [
     "美元指數",
-    "106.1（+0.06%）",
-    0
+    "106.3（+0.20%）",
+    -1
    ],
    [
     "VIX 恐慌指數",
