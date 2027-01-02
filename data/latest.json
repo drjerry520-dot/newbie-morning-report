@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T09:56+08:00",
+ "generated_at": "2027-01-02T10:11+08:00",
  "errors": [
   "foreign_oi: pandas.errors.ParserError: Error tokenizing data. C error: Expected 1 fields in line 11, saw 2",
   "night_session: pandas.errors.ParserError: Error tokenizing data. C error: Expected 1 fields in line 11, saw 2"
@@ -429,9 +429,9 @@
   "date": "2026-12-31"
  },
  "btc": {
-  "v": 47124.5391,
-  "chg": -2198.6484,
-  "pct": -4.46,
+  "v": 47206.0703,
+  "chg": -2117.1172,
+  "pct": -4.29,
   "date": "2027-01-02"
  },
  "us_date": "2026-12-31",
