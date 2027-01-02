@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T10:38+08:00",
+ "generated_at": "2027-01-02T09:56+08:00",
  "errors": [
   "foreign_oi: pandas.errors.ParserError: Error tokenizing data. C error: Expected 1 fields in line 11, saw 2",
   "night_session: pandas.errors.ParserError: Error tokenizing data. C error: Expected 1 fields in line 11, saw 2"
@@ -387,9 +387,9 @@
   "date": "2026-12-31"
  },
  "move": {
-  "v": 100.2939,
-  "chg": 11.6539,
-  "pct": 13.15,
+  "v": 100.29,
+  "chg": 11.65,
+  "pct": 13.14,
   "date": "2026-12-31"
  },
  "hyg": {
@@ -405,34 +405,34 @@
   "date": "2026-12-31"
  },
  "dxy": {
-  "v": 107.447,
-  "chg": 0.447,
-  "pct": 0.42,
+  "v": 107.44,
+  "chg": 0.44,
+  "pct": 0.41,
   "date": "2026-12-31"
  },
  "brent": {
-  "v": 90.26,
-  "chg": 3.23,
-  "pct": 3.71,
+  "v": 90.33,
+  "chg": 3.3,
+  "pct": 3.79,
   "date": "2026-12-31"
  },
  "wti": {
-  "v": 80.64,
-  "chg": 4.28,
-  "pct": 5.61,
+  "v": 80.87,
+  "chg": 4.51,
+  "pct": 5.91,
   "date": "2026-12-31"
  },
  "gold": {
-  "v": 3588.8999,
-  "chg": 55.2998,
-  "pct": 1.56,
+  "v": 3596.7,
+  "chg": 63.0999,
+  "pct": 1.79,
   "date": "2026-12-31"
  },
  "btc": {
-  "v": 49207.7891,
-  "chg": -730.4141,
-  "pct": -1.46,
-  "date": "2027-01-01"
+  "v": 47124.5391,
+  "chg": -2198.6484,
+  "pct": -4.46,
+  "date": "2027-01-02"
  },
  "us_date": "2026-12-31",
  "risk": {
@@ -445,7 +445,7 @@
    ],
    [
     "美元指數",
-    "107.4（+0.42%）",
+    "107.4（+0.41%）",
     -1
    ],
    [
